@@ -13,7 +13,7 @@ const UsersTable = ({ users }: props) => {
     <>
       
 
-          <table className="w-full border">
+          <table className="w-full border max-w-[90vw] mx-auto my-14">
             <thead>
               <tr className="">
                 <th>Name</th>

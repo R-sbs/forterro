@@ -9,7 +9,7 @@ export default async function Home() {
             Demo project to display users{" "}
           </h1>
         </div>
-        <Link href={"/users"}>View Users Table</Link>
+        <Link href={"/users"} className="border rounded-md hover:scale-95 px-8 py-4 hover:backdrop-blur-2xl">Click here to View Users Table</Link>
       </main>
     </div>
   );

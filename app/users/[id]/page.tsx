@@ -7,6 +7,7 @@ interface Props {
 }
 
 export default async function UserDetails({ params }: Props) {
+  console.log("User ID:", params.id);
   
   try {
     const user = await getUserById(params.id)

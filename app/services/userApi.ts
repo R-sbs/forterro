@@ -13,12 +13,12 @@ export async function getUsers(): Promise<User[]> {
   return data.users
 }
 
-export async function getUserById(id: string): Promise<User> {
-  const res = await fetch(`${BASE_URL}/${id}`)
+export async function getUserById(id: string) {
+  const res = await fetch(`https://dummyjson.com/users/${id}`);
 
   if (!res.ok) {
-    throw new Error("Failed to fetch user")
+    throw new Error("Failed to fetch user");
   }
 
-  return res.json()
+  return res.json();
 }
