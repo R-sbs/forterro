@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+.table-head {
+  border: 1px solid white;
+  min-width: fit-content;
+  padding: 12px 24px !important;
+}
+
+th, td {
+  min-width: 200px !important;
+}
