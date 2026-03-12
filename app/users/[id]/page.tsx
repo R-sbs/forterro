@@ -6,11 +6,11 @@ interface Props {
   }
 }
 
-export default async function UserDetails({ params }: Props) {
-  console.log("User ID:", params.id);
+export default async function UserDetails({ params }: {params: Promise<{ id: string }>}) {
   
   try {
-    const user = await getUserById(params.id)
+    const { id } = await params;
+    const user = await getUserById(id)
 
     return (
       <div className="p-6">
